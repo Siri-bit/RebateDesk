@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RebateDesk · Customer workspace</title>
+<link rel="icon" href="data:,">
+<link href="/assets/style.css" rel="stylesheet">
+<script defer src="/assets/app.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M10 4c1.1 6.4 2.8 8.1 9 9-6.2.9-7.9 2.6-9 9-1-6.4-2.8-8.1-9-9 6.2-.9 8-2.6 9-9Z" fill="currentColor" stroke="none"/><path d="M19 1v6m-3-3h6"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="restartIcon" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1.5 7"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+<symbol id="medal" viewBox="0 0 24 24"><path d="m3 9 4-5h10l4 5-9 11L3 9Zm0 0h18M10 4 8 9l4 11 4-11-2-5"/></symbol>
+<symbol id="graph" viewBox="0 0 24 24"><path d="M3 18 10 11l4 4 7-9m-6 0h6v6"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></symbol>
+<symbol id="receipt" viewBox="0 0 24 24"><path d="M5 3l3 2 4-2 4 2 3-2v18l-3-2-4 2-4-2-3 2zm4 6h6m-6 4h6m-6 4h2"/></symbol>
+<symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8m-8 5h.2m3.8 0h.2m3.8 0h.2M8 17h.2m3.8 0h.2m3.8 0h.2"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+</defs></svg>
+<header><div class="wrap nav">
+<div class="brand"><svg viewBox="0 0 42 42" class="logo" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#006858"/><path d="m9 16 12-7 12 7-12 7Z" fill="#c7ffab"/><path d="m9 21 12 7 12-7m-24 5 12 7 12-7" fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round"/></svg>RebateDesk</div>
+<div class="identity"><span class="demo">Demo data</span><label class="select"><span id="avatar">AT</span><span id="accountName">Atlas Traders</span><svg class="ic"><use href="#chev"/></svg><select id="customer" aria-label="Choose demo customer"></select></label></div>
+</div></header>
+<main class="wrap">
+<div class="title"><div><h1>Rebate overview</h1><p>Q4 2026 <span>·</span> Updated 25 Dec 2026</p></div>
+<a class="primary" id="downloadLink" href="#" download><svg class="ic"><use href="#download"/></svg>Download statement</a></div>
+<p id="error" role="alert" hidden></p>
+<div class="grid">
+<section class="metrics" aria-label="Rebate balance and projections">
+<article class="balance">
+<svg class="art" viewBox="0 0 500 280" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div class="heading"><span>Estimated rebate</span><span class="tier"><svg class="ic"><use href="#medal"/></svg><strong id="tier">—</strong></span></div>
+<div class="big" id="earn">—</div>
+<p id="basis"></p>
+<div class="progressInfo"><span id="nextLabel"></span><b id="gap"></b></div>
+<div class="track"><div id="bar"></div></div>
+<div class="barLabels"><span id="progress"></span><span id="target"></span></div>
+</article>
+<article class="panel calc" id="calculator">
+<div class="heading"><h2><svg class="ic"><use href="#calc"/></svg>Purchase simulator</h2><button class="text" id="restore">Reset</button></div>
+<label for="purchase">Additional purchase</label>
+<div class="field"><span>₹</span><input id="purchase" autocomplete="off" inputmode="decimal" maxlength="16" aria-describedby="hint"></div>
+<input id="slider" type="range" min="0" max="300000" step="1000" value="120000" aria-label="Additional purchase in rupees">
+<div class="barLabels"><span>₹0</span><span id="maximum">₹3,00,000</span></div>
+<div class="project" aria-live="polite"><div><div class="sm">Projected rebate</div><b id="projected">—</b><span id="increase"></span></div><div id="projectedTier"></div></div>
+<div id="hint"></div>
+</article>
+</section>
+<section class="panel chat" id="chat">
+<div class="chatHead"><div class="ai"><svg class="ic"><use href="#spark"/></svg></div><div><h2>Rebate assistant</h2><div class="mode" id="mode"></div></div><button id="reset" class="square" title="Start a new chat" aria-label="Start a new chat"><svg class="ic"><use href="#restartIcon"/></svg></button></div>
+<div class="feed" id="feed" role="log" aria-label="Conversation" aria-live="polite"></div>
+<div class="compose"><form id="question"><input id="ask" placeholder="Ask about your rebate…" autocomplete="off" aria-label="Ask about your rebate" maxlength="300" required><button class="send" aria-label="Send message" disabled><svg class="ic"><use href="#up"/></svg></button></form><p id="privacy"></p></div>
+</section>
+</div>
+<footer><button class="text" id="transactions"><svg class="ic"><use href="#receipt"/></svg>View purchase ledger</button><a href="/docs" target="_blank" rel="noopener">API documentation ↗</a></footer>
+</main>
+<dialog id="ledger"><div class="heading"><h2>Purchase ledger</h2><button id="close" class="square" aria-label="Close ledger"><svg class="ic"><use href="#cross"/></svg></button></div><p id="whose"></p>
+<table><thead><tr><th>Date</th><th>Reference</th><th>Amount</th></tr></thead><tbody id="entries"></tbody><tfoot><tr><th colspan="2">Net purchases</th><th id="total"></th></tr></tfoot></table><p>Refunds reduce eligible purchases. The highest tier reached applies to the entire net amount.</p></dialog>
+</body>
+</html>
