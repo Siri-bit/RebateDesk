@@ -1,0 +1,127 @@
+What is my current rebate?,balance
+How much cashback have I earned?,balance
+Show my rebate amount,balance
+How much is my rebate worth today?,balance
+Current rebate balance,balance
+Show me my earnings,balance
+What have I earned so far?,balance
+How much rebate will I get?,balance
+What is my estimated payout?,balance
+How much have I earned this quarter?,balance
+How much more should I purchase to reach the next tier?,next_tier
+How do I reach the next level?,next_tier
+How far am I from the next tier?,next_tier
+What is my remaining target?,next_tier
+How much left for a higher rate?,next_tier
+Next tier gap,next_tier
+How much more do I need to spend?,next_tier
+Get me to the next slab,next_tier
+How much until I qualify for a higher rebate?,next_tier
+What is the next milestone?,next_tier
+What is my settlement status?,settlement
+Has my rebate been paid?,settlement
+Where is my credit note?,settlement
+When will I get paid?,settlement
+Previous quarter settlement,settlement
+Is my payout pending?,settlement
+Did I receive my payment?,settlement
+Check my payment status,settlement
+Has the credit been issued?,settlement
+Is the rebate settled?,settlement
+Can I download my achievement statement?,statement
+Give me a PDF,statement
+Download my rebate statement,statement
+Export this report,statement
+I need a copy of my statement,statement
+Send me the quarterly statement,statement
+Print my rebate report,statement
+I want the pdf statement,statement
+Get a statement,statement
+Download the file,statement
+How is my rebate calculated?,formula
+Explain the rebate rules,formula
+What is my current rate?,formula
+Which tier am I in?,formula
+How do tiers work?,formula
+Show my rebate percentage,formula
+Why am I in this tier?,formula
+How does the calculation work?,formula
+What are the rebate slabs?,formula
+What is the formula?,formula
+Which invoices count?,ledger
+Show my purchases,ledger
+How much have I spent?,ledger
+What are my net purchases?,ledger
+Were refunds deducted?,ledger
+Show my transaction history,ledger
+List my invoices and returns,ledger
+What did I buy this quarter?,ledger
+How much was refunded?,ledger
+Show me the ledger,ledger
+What if I buy more?,simulate
+Simulate a purchase,simulate
+Project my rebate for another order,simulate
+What if I spend more?,simulate
+Calculate a hypothetical order,simulate
+If I buy another product how much would I earn?,simulate
+Try an extra purchase,simulate
+Show me the calculator,simulate
+Predict my rebate after another purchase,simulate
+Estimate a new order,simulate
+How close am I to Gold?,next_tier
+How much more to get to Gold?,next_tier
+How much do I need for Gold?,next_tier
+How much to reach Silver?,next_tier
+How far to Bronze?,next_tier
+How much did I spend?,ledger
+spending details,ledger
+Show my current tier,formula
+What is my rebate rate?,formula
+What is my tier?,formula
+How much have I earned?,balance
+My rebate,balance
+What if I place another order?,simulate
+What happens if I spend extra?,simulate
+Why was my refund deducted?,ledger
+How much are my quarterly earnings?,balance
+Tell me the rebate I will receive,balance
+What is my expected rebate payout?,balance
+What rebate will I get on my purchases?,balance
+How much money am I eligible for?,balance
+Show my cashback balance,balance
+How much is left to reach the next target?,next_tier
+What is the gap to my next tier?,next_tier
+How close am I to the next slab?,next_tier
+What purchase is needed to reach Bronze?,next_tier
+How much more must I spend to qualify?,next_tier
+How much more for the next level?,next_tier
+When will my rebate be settled?,settlement
+Is my payment pending?,settlement
+When do I get my credit note?,settlement
+Check whether my rebate was paid,settlement
+Has the previous quarter been settled?,settlement
+What is the expected payment date?,settlement
+I want to see the statement,statement
+Get a PDF copy of my quarterly report,statement
+Please give me a copy,statement
+Share my statement,statement
+Show me a downloadable report,statement
+I need my rebate certificate,statement
+How is the rebate rate calculated?,formula
+Which percentage applies to my purchases?,formula
+What are the rules for each tier?,formula
+Show all rebate slabs,formula
+Explain the formula,formula
+My tier and current rate,formula
+Show me this quarter's invoice history,ledger
+What is my quarterly spend?,ledger
+Can you show me the purchase ledger?,ledger
+How much did I spend on purchases this quarter?,ledger
+Show refund details,ledger
+How do returns affect my eligible purchases?,ledger
+Can I use the purchase calculator?,simulate
+What if I order more goods?,simulate
+How much would a new order earn?,simulate
+If I spend more how much will I earn?,simulate
+Show my projected earnings for an extra order,simulate
+What would happen with an additional purchase?,simulate
